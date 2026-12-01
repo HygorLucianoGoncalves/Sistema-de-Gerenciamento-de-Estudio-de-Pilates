@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"estudio"},{"l":"estudio.modelo"},{"l":"estudio.relatorio"},{"l":"estudio.visao"}];updateSearchResults();
